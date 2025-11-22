@@ -1,0 +1,14 @@
+LLM-Large language models eg: chatgpt
+
+#Levels
+1. Prompt engineering
+2. Model fine tuning
+3. Build your own LLM
+
+
+OpenAI Models advantages
+1. customizable messages
+2. adjust input parameters
+3. process image and other files
+4. model fine tuning functionalities 
+5. input audio for transcription and translations etc
